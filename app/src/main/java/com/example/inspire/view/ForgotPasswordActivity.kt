@@ -58,6 +58,10 @@ class ForgotPasswordActivity : ComponentActivity() {
     }
 }
 
+/**
+ * Composable screen that renders the Reset Password / Forgot Password layout.
+ * Includes email input field, reset link dispatch button, and navigation options.
+ */
 @Composable
 fun ForgotPasswordBody() {
     var email by remember { mutableStateOf("") }
