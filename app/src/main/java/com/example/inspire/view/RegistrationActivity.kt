@@ -58,6 +58,10 @@ class RegistrationActivity : ComponentActivity() {
     }
 }
 
+/**
+ * Composable screen that renders the User Registration layout.
+ * Displays input fields for full name, email, password, and date of birth.
+ */
 @Composable
 fun RegistrationBody() {
     var fullName by remember { mutableStateOf("") }
