@@ -52,13 +52,6 @@
             android:theme="@style/Theme.Inspire"
             android:windowSoftInputMode="adjustResize" />
 
-        <activity
-            android:name=".view.CalculatorActivity"
-            android:exported="true"
-            android:label="Calculator"
-            android:theme="@style/Theme.Inspire"
-            android:windowSoftInputMode="adjustResize" />
-
     </application>
 
 </manifest>
